@@ -1,0 +1,39 @@
+{
+  "FormKey": "01A228:GreaseRatGarbs.esp",
+  "EditorID": "TNGR_co_Squirrel",
+  "Components": [
+    {
+      "Component": "1223C7:Fallout4.esm",
+      "Count": 3
+    },
+    {
+      "Component": "01FAAE:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "01FAA5:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "0AF0E2:Fallout4.esm",
+      "Count": 1
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "STR +1, AGI +1, Damage Resistance +1, Radiation Resistance +10"
+  },
+  "CreatedObject": "004C54:GreaseRatGarbs.esp",
+  "Categories": [
+    "01A223:GreaseRatGarbs.esp"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

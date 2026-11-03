@@ -1,0 +1,65 @@
+{
+  "FormKey": "000810:AtomsGloryThreads.esp",
+  "EditorID": "TNCA_Armor_Champion_Rags",
+  "ObjectBounds": {
+    "First": "-15, -18, 0",
+    "Second": "16, 18, 12"
+  },
+  "PreviewTransform": "186DD7:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Atom's Champion Rags"
+  },
+  "ObjectEffect": "2483DA:Fallout4.esm",
+  "WorldModel": {
+    "Male": {
+      "Model": {
+        "File": "Tinuvia\\CoA-outfits\\CoA_NoMetalGO.nif",
+        "Data": "0x0400000000000000000000000000000000000000"
+      }
+    }
+  },
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "Body",
+      "LeftHand",
+      "RightHand"
+    ]
+  },
+  "Race": "013746:Fallout4.esm",
+  "Keywords": [
+    "04F42C:Fallout4.esm",
+    "07820B:Fallout4.esm",
+    "23D317:Fallout4.esm"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "InstanceNaming": "184BC1:Fallout4.esm",
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "0009BF:AtomsGloryThreads.esp"
+    },
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "0009C0:AtomsGloryThreads.esp"
+    }
+  ],
+  "Value": 15,
+  "Weight": 1.5,
+  "Unused": "0x000000",
+  "Resistances": [
+    {
+      "DamageType": "060A85:Fallout4.esm",
+      "Value": 25
+    }
+  ],
+  "AttachParentSlots": [],
+  "ObjectTemplates": [
+    {
+      "Default": true
+    }
+  ]
+}

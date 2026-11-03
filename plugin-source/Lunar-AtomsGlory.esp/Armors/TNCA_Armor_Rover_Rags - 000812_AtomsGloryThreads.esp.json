@@ -1,0 +1,99 @@
+{
+  "FormKey": "000812:AtomsGloryThreads.esp",
+  "EditorID": "TNCA_Armor_Rover_Rags",
+  "ObjectBounds": {
+    "First": "-15, -18, 0",
+    "Second": "16, 18, 12"
+  },
+  "PreviewTransform": "186DD7:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Atom's Rover Rags"
+  },
+  "ObjectEffect": "192192:Fallout4.esm",
+  "WorldModel": {
+    "Male": {
+      "Model": {
+        "File": "Tinuvia\\CoA-outfits\\CoA_NoMetalGO.nif",
+        "Data": "0x0400000000000000000000000000000000000000"
+      }
+    }
+  },
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "HairTop",
+      "HairLong",
+      "Body",
+      "TorsoUnderArmor",
+      "LeftArmUnderArmor",
+      "RightArmUnderArmor",
+      "LeftLegUnderArmor",
+      "RightLegUnderArmor",
+      "TorsoArmor",
+      "LeftArmArmor",
+      "RightArmArmor",
+      "LeftLegArmor",
+      "RightLegArmor"
+    ]
+  },
+  "Race": "013746:Fallout4.esm",
+  "Keywords": [
+    "04F42C:Fallout4.esm",
+    "07820B:Fallout4.esm",
+    "20DE40:Fallout4.esm",
+    "23D317:Fallout4.esm"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "InstanceNaming": "184BC1:Fallout4.esm",
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "0009AA:AtomsGloryThreads.esp"
+    },
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "19DB8E:Fallout4.esm"
+    }
+  ],
+  "Value": 30,
+  "Weight": 2.0,
+  "ArmorRating": 2,
+  "Unused": "0x000000",
+  "Resistances": [
+    {
+      "DamageType": "060A85:Fallout4.esm",
+      "Value": 20
+    }
+  ],
+  "AttachParentSlots": [
+    "20DE3E:Fallout4.esm"
+  ],
+  "ObjectTemplates": [
+    {
+      "Default": true,
+      "Properties": [
+        {
+          "MutagenObjectType": "ObjectModFormLinkIntProperty<Armor+Property>",
+          "Property": "MaterialSwaps",
+          "Record": "01180C:AtomsGloryThreads.esp",
+          "Value": 289,
+          "FunctionType": "Add"
+        }
+      ]
+    },
+    {
+      "Keywords": [
+        "20DE43:Fallout4.esm"
+      ],
+      "Includes": [
+        {
+          "Mod": "20DE3F:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    }
+  ]
+}

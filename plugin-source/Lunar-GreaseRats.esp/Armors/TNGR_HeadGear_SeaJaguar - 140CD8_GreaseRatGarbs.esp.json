@@ -1,0 +1,82 @@
+{
+  "FormKey": "140CD8:GreaseRatGarbs.esp",
+  "EditorID": "TNGR_HeadGear_SeaJaguar",
+  "ObjectBounds": {
+    "First": "-25, -14, 0",
+    "Second": "11, 13, 8"
+  },
+  "PreviewTransform": "186DD6:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Helmet Sea Jaguar"
+  },
+  "ObjectEffect": "192193:Fallout4.esm",
+  "WorldModel": {
+    "Male": {
+      "Model": {
+        "File": "Tinuvia\\GreaseRatGarbs\\GO_HGSeaJaguar.nif",
+        "Data": "0x0400000000000000000000000000000000000000"
+      }
+    }
+  },
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "HairTop",
+      "HairLong",
+      "Headband",
+      "Eyes",
+      "Beard",
+      "Mouth"
+    ]
+  },
+  "Race": "013746:Fallout4.esm",
+  "Keywords": [
+    "10C418:Fallout4.esm",
+    "07820B:Fallout4.esm",
+    "1E5F73:Fallout4.esm",
+    "23D317:Fallout4.esm",
+    "07FACA:Fallout4.esm",
+    "03C4F0:GreaseRatGarbs.esp"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "140CD7:GreaseRatGarbs.esp"
+    }
+  ],
+  "Value": 25,
+  "Weight": 2.0,
+  "ArmorRating": 2,
+  "Unused": "0x000000",
+  "AttachParentSlots": [
+    "1E32C8:Fallout4.esm"
+  ],
+  "ObjectTemplates": [
+    {
+      "Default": true,
+      "Includes": [
+        {
+          "Mod": "18E59C:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Standard"
+      },
+      "Includes": [
+        {
+          "Mod": "03C4F1:GreaseRatGarbs.esp",
+          "DontUseAll": true
+        }
+      ]
+    }
+  ]
+}

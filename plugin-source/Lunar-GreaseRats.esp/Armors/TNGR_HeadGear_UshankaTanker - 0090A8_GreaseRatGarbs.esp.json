@@ -1,0 +1,75 @@
+{
+  "FormKey": "0090A8:GreaseRatGarbs.esp",
+  "EditorID": "TNGR_HeadGear_UshankaTanker",
+  "ObjectBounds": {
+    "First": "-10, -9, -1",
+    "Second": "8, 12, 10"
+  },
+  "PreviewTransform": "24951F:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Hat Ushanka Tanker"
+  },
+  "WorldModel": {
+    "Male": {
+      "Model": {
+        "File": "Tinuvia\\GreaseRatGarbs\\GO_HGUshankaTanker.nif",
+        "Data": "0x0400000000000000000000000000000000000000"
+      }
+    }
+  },
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "HairTop",
+      "HairLong",
+      "Headband"
+    ]
+  },
+  "Race": "013746:Fallout4.esm",
+  "Keywords": [
+    "12EEE8:Fallout4.esm",
+    "07820B:Fallout4.esm",
+    "07FACA:Fallout4.esm",
+    "03C4F0:GreaseRatGarbs.esp"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "0090A7:GreaseRatGarbs.esp"
+    }
+  ],
+  "Value": 15,
+  "Weight": 0.3,
+  "Unused": "0x000000",
+  "AttachParentSlots": [
+    "1E32C8:Fallout4.esm"
+  ],
+  "ObjectTemplates": [
+    {
+      "Default": true,
+      "Includes": [
+        {
+          "Mod": "18E59C:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Standard"
+      },
+      "Includes": [
+        {
+          "Mod": "03C4F1:GreaseRatGarbs.esp",
+          "DontUseAll": true
+        }
+      ]
+    }
+  ]
+}

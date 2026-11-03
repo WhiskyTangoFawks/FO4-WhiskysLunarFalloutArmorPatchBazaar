@@ -1,0 +1,31 @@
+{
+  "FormKey": "140CD9:GreaseRatGarbs.esp",
+  "EditorID": "TNGR_co_HeadGear_SeaJaguar",
+  "Components": [
+    {
+      "Component": "01FAA5:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "0330FF:Fallout4.esm",
+      "Count": 2
+    },
+    {
+      "Component": "01FAAE:Fallout4.esm",
+      "Count": 1
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "PER +1"
+  },
+  "CreatedObject": "140CD8:GreaseRatGarbs.esp",
+  "Categories": [
+    "01A223:GreaseRatGarbs.esp"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

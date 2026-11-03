@@ -1,0 +1,27 @@
+{
+  "FormKey": "01A23F:GreaseRatGarbs.esp",
+  "EditorID": "TNGR_co_BackPack_Nuked",
+  "Components": [
+    {
+      "Component": "01FAAE:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "0E6B2E:Fallout4.esm",
+      "Count": 1
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Increases Carry Weight by 20."
+  },
+  "CreatedObject": "00D4FE:GreaseRatGarbs.esp",
+  "Categories": [
+    "01A223:GreaseRatGarbs.esp"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

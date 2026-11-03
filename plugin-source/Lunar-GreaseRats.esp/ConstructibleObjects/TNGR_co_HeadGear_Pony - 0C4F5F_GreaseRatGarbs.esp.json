@@ -1,0 +1,35 @@
+{
+  "FormKey": "0C4F5F:GreaseRatGarbs.esp",
+  "EditorID": "TNGR_co_HeadGear_Pony",
+  "Components": [
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "01FAA5:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "023432:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "01FA9B:Fallout4.esm",
+      "Count": 1
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "LCK +1"
+  },
+  "CreatedObject": "0C0B07:GreaseRatGarbs.esp",
+  "Categories": [
+    "01A223:GreaseRatGarbs.esp"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

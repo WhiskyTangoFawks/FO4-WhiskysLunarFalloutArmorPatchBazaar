@@ -1,0 +1,31 @@
+{
+  "FormKey": "0C4F5E:GreaseRatGarbs.esp",
+  "EditorID": "TNGR_co_HeadGear_YaoGuai",
+  "Components": [
+    {
+      "Component": "01FAA5:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "01FAAE:Fallout4.esm",
+      "Count": 3
+    },
+    {
+      "Component": "01FAA4:Fallout4.esm",
+      "Count": 1
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "END +2"
+  },
+  "CreatedObject": "0C0B06:GreaseRatGarbs.esp",
+  "Categories": [
+    "01A223:GreaseRatGarbs.esp"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

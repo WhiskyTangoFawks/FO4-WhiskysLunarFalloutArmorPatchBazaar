@@ -1,0 +1,4 @@
+{"version":1,"steps":[
+{"copy":["Scripts"]},
+{"compile":["Lunar-AtomsGlory.esp","Lunar-GreaseRats.esp","LunarTutorialArmor.esp","Ragged Thunder.esp"]}
+]}

@@ -1,0 +1,35 @@
+{
+  "FormKey": "0D1C5D:GreaseRatGarbs.esp",
+  "EditorID": "TNGR_co_HeadGear_Cossack",
+  "Components": [
+    {
+      "Component": "01FAA5:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "01FAAE:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "192699:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "192697:Fallout4.esm",
+      "Count": 1
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "CHR +1"
+  },
+  "CreatedObject": "0D1C5B:GreaseRatGarbs.esp",
+  "Categories": [
+    "01A223:GreaseRatGarbs.esp"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

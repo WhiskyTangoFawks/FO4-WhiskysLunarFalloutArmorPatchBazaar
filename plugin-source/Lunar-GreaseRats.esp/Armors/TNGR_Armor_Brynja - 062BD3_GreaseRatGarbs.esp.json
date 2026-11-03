@@ -1,0 +1,74 @@
+{
+  "FormKey": "062BD3:GreaseRatGarbs.esp",
+  "EditorID": "TNGR_Armor_Brynja",
+  "ObjectBounds": {
+    "First": "-14, -21, 0",
+    "Second": "15, 14, 7"
+  },
+  "PreviewTransform": "186DDF:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Brynja"
+  },
+  "ObjectEffect": "192193:Fallout4.esm",
+  "WorldModel": {
+    "Male": {
+      "Model": {
+        "File": "Tinuvia\\GreaseRatGarbs\\GO_Brynja.nif",
+        "Data": "0x0400000000000000000000000000000000000000"
+      }
+    }
+  },
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "Body"
+    ]
+  },
+  "Race": "013746:Fallout4.esm",
+  "Keywords": [
+    "04F42C:Fallout4.esm",
+    "23D317:Fallout4.esm",
+    "07820B:Fallout4.esm",
+    "015DBA:GreaseRatGarbs.esp",
+    "1909D7:Fallout4.esm"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "062BD2:GreaseRatGarbs.esp"
+    }
+  ],
+  "Value": 20,
+  "Weight": 3.0,
+  "ArmorRating": 1,
+  "Unused": "0x000000",
+  "Resistances": [
+    {
+      "DamageType": "060A81:Fallout4.esm",
+      "Value": 5
+    }
+  ],
+  "AttachParentSlots": [],
+  "ObjectTemplates": [
+    {
+      "Default": true
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Standard"
+      },
+      "Includes": [
+        {
+          "Mod": "015DB9:GreaseRatGarbs.esp",
+          "DontUseAll": true
+        }
+      ]
+    }
+  ]
+}

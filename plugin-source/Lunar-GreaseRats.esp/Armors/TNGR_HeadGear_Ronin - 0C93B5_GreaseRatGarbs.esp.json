@@ -1,0 +1,156 @@
+{
+  "FormKey": "0C93B5:GreaseRatGarbs.esp",
+  "EditorID": "TNGR_HeadGear_Ronin",
+  "ObjectBounds": {
+    "First": "-8, -9, -6",
+    "Second": "9, 10, 15"
+  },
+  "PreviewTransform": "248D6A:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Helmet Ronin"
+  },
+  "WorldModel": {
+    "Male": {
+      "Model": {
+        "File": "Tinuvia\\GreaseRatGarbs\\GO_HGCabledCombat.nif",
+        "Data": "0x0400000000000000000000000000000000000000"
+      }
+    },
+    "Female": {
+      "Model": {
+        "File": "Armor\\CombatArmor\\GO_Helmet.nif",
+        "Data": "0x0400000000000000000000000000000000000000"
+      }
+    }
+  },
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "HairTop",
+      "HairLong",
+      "Headband"
+    ]
+  },
+  "Race": "013746:Fallout4.esm",
+  "Keywords": [
+    "0F4AE9:Fallout4.esm",
+    "10C418:Fallout4.esm",
+    "24A0F9:Fallout4.esm",
+    "19B812:Fallout4.esm",
+    "07820B:Fallout4.esm",
+    "237E56:Fallout4.esm",
+    "23D317:Fallout4.esm",
+    "07FACA:Fallout4.esm",
+    "03C4F0:GreaseRatGarbs.esp"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "InstanceNaming": "184BC1:Fallout4.esm",
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "0C93B3:GreaseRatGarbs.esp"
+    },
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "22DA5B:Fallout4.esm"
+    }
+  ],
+  "Value": 35,
+  "Weight": 4.0,
+  "ArmorRating": 10,
+  "Unused": "0x000000",
+  "Resistances": [
+    {
+      "DamageType": "060A81:Fallout4.esm",
+      "Value": 10
+    }
+  ],
+  "AttachParentSlots": [
+    "1E32C8:Fallout4.esm",
+    "0536C6:Fallout4.esm",
+    "24A0FA:Fallout4.esm"
+  ],
+  "ObjectTemplates": [
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Default"
+      },
+      "Default": true,
+      "Includes": [
+        {
+          "Mod": "19B80C:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Standard"
+      },
+      "Includes": [
+        {
+          "Mod": "19B80C:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Brotherhood"
+      },
+      "AddonIndex": 1,
+      "Keywords": [
+        "17B089:Fallout4.esm"
+      ],
+      "Includes": [
+        {
+          "Mod": "19B80D:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Standard Epic"
+      },
+      "AddonIndex": 1,
+      "Keywords": [
+        "05F42D:Fallout4.esm"
+      ],
+      "Includes": [
+        {
+          "Mod": "19B819:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Brotherhood"
+      },
+      "AddonIndex": 3,
+      "Keywords": [
+        "17B089:Fallout4.esm"
+      ],
+      "Includes": [
+        {
+          "Mod": "19B80D:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    }
+  ]
+}

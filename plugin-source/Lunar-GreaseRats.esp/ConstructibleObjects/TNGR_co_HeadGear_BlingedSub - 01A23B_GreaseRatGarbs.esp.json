@@ -1,0 +1,35 @@
+{
+  "FormKey": "01A23B:GreaseRatGarbs.esp",
+  "EditorID": "TNGR_co_HeadGear_BlingedSub",
+  "Components": [
+    {
+      "Component": "01FAA5:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "060E7C:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "1223C7:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "01FAAE:Fallout4.esm",
+      "Count": 1
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "END +2"
+  },
+  "CreatedObject": "015DD2:GreaseRatGarbs.esp",
+  "Categories": [
+    "01A223:GreaseRatGarbs.esp"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

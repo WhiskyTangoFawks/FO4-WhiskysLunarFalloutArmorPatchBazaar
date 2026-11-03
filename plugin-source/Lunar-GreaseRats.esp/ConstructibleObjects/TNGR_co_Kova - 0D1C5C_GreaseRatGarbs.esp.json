@@ -1,0 +1,39 @@
+{
+  "FormKey": "0D1C5C:GreaseRatGarbs.esp",
+  "EditorID": "TNGR_co_Kova",
+  "Components": [
+    {
+      "Component": "1223C7:Fallout4.esm",
+      "Count": 3
+    },
+    {
+      "Component": "01FAAE:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "01FAA5:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "059B2E:Fallout4.esm",
+      "Count": 1
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "CHR +2, Damage Resistance +1, Fire Resistance +10"
+  },
+  "CreatedObject": "0D1C5A:GreaseRatGarbs.esp",
+  "Categories": [
+    "01A223:GreaseRatGarbs.esp"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

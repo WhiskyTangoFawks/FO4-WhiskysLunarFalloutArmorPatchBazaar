@@ -1,0 +1,16 @@
+{
+  "ModKey": "LunarTutorialArmor.esp",
+  "GameRelease": "Fallout4",
+  "ModHeader": {
+    "Flags": [
+      "Small"
+    ],
+    "Stats": {
+      "Version": 0.95,
+      "NextFormID": 2054
+    },
+    "Author": "WhiskyTangoFox",
+    "Description": "",
+    "INTV": "0x01000000"
+  }
+}

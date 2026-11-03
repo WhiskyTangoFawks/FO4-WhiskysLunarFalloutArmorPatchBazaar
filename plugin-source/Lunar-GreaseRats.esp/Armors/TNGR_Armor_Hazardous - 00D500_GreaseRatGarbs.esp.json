@@ -1,0 +1,80 @@
+{
+  "FormKey": "00D500:GreaseRatGarbs.esp",
+  "EditorID": "TNGR_Armor_Hazardous",
+  "ObjectBounds": {
+    "First": "-13, -9, 0",
+    "Second": "13, 10, 6"
+  },
+  "PreviewTransform": "186DDF:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Hazardous"
+  },
+  "ObjectEffect": "192194:Fallout4.esm",
+  "WorldModel": {
+    "Male": {
+      "Model": {
+        "File": "Tinuvia\\GreaseRatGarbs\\GO_Hazardous.nif",
+        "Data": "0x0400000000000000000000000000000000000000"
+      }
+    }
+  },
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "Body"
+    ]
+  },
+  "Race": "013746:Fallout4.esm",
+  "Keywords": [
+    "04F42C:Fallout4.esm",
+    "015DBA:GreaseRatGarbs.esp",
+    "07820B:Fallout4.esm",
+    "23D317:Fallout4.esm",
+    "1909D7:Fallout4.esm"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "00D4FF:GreaseRatGarbs.esp"
+    }
+  ],
+  "Value": 20,
+  "Weight": 3.0,
+  "ArmorRating": 1,
+  "Unused": "0x000000",
+  "Resistances": [
+    {
+      "DamageType": "060A85:Fallout4.esm",
+      "Value": 10
+    },
+    {
+      "DamageType": "060A81:Fallout4.esm",
+      "Value": 5
+    }
+  ],
+  "AttachParentSlots": [
+    "1E32C8:Fallout4.esm"
+  ],
+  "ObjectTemplates": [
+    {
+      "Default": true
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Standard"
+      },
+      "Includes": [
+        {
+          "Mod": "015DB9:GreaseRatGarbs.esp",
+          "DontUseAll": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "FormKey": "000007:Lunar-GreaseRats.esp",
+  "EditorID": "TNGR_LL_FullArmor_All",
+  "MaxCount": 0,
+  "Flags": [
+    "CalculateFromAllLevelsLessThanOrEqualPlayer",
+    "CalculateForEachItemInCount"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "004C54:GreaseRatGarbs.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "09E85E:GreaseRatGarbs.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "0B3DFF:GreaseRatGarbs.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "0D1C5A:GreaseRatGarbs.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "0F3EFF:GreaseRatGarbs.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "0F8354:GreaseRatGarbs.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "0F8355:GreaseRatGarbs.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "0F8356:GreaseRatGarbs.esp",
+        "Count": 1
+      }
+    }
+  ]
+}

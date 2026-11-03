@@ -1,0 +1,75 @@
+{
+  "FormKey": "0C0B08:GreaseRatGarbs.esp",
+  "EditorID": "TNGR_HeadGear_TopHat",
+  "ObjectBounds": {
+    "First": "-10, -14, -3",
+    "Second": "10, 11, 10"
+  },
+  "PreviewTransform": "186DD6:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Hat Top"
+  },
+  "ObjectEffect": "192195:Fallout4.esm",
+  "WorldModel": {
+    "Male": {
+      "Model": {
+        "File": "Tinuvia\\GreaseRatGarbs\\GO_HGTopHat.nif",
+        "Data": "0x0400000000000000000000000000000000000000"
+      }
+    }
+  },
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "HairTop",
+      "Headband"
+    ]
+  },
+  "Race": "013746:Fallout4.esm",
+  "Keywords": [
+    "12EEE8:Fallout4.esm",
+    "07820B:Fallout4.esm",
+    "07FACA:Fallout4.esm",
+    "03C4F0:GreaseRatGarbs.esp"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "0C0B05:GreaseRatGarbs.esp"
+    }
+  ],
+  "Value": 25,
+  "Weight": 0.4,
+  "Unused": "0x000000",
+  "AttachParentSlots": [
+    "1E32C8:Fallout4.esm"
+  ],
+  "ObjectTemplates": [
+    {
+      "Default": true,
+      "Includes": [
+        {
+          "Mod": "18E59C:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Standard"
+      },
+      "Includes": [
+        {
+          "Mod": "03C4F1:GreaseRatGarbs.esp",
+          "DontUseAll": true
+        }
+      ]
+    }
+  ]
+}

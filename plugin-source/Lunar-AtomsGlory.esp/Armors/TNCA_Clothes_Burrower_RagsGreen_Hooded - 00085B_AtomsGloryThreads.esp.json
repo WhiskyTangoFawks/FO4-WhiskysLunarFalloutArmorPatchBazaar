@@ -1,0 +1,78 @@
+{
+  "FormKey": "00085B:AtomsGloryThreads.esp",
+  "EditorID": "TNCA_Clothes_Burrower_RagsGreen_Hooded",
+  "PreviewTransform": "186DD7:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Atom's Burrower Green Rags Hooded"
+  },
+  "ObjectEffect": "2483D5:Fallout4.esm",
+  "WorldModel": {
+    "Male": {
+      "Model": {
+        "File": "Tinuvia\\CoA-outfits\\CoA_NoMetalGO.nif",
+        "Data": "0x0400000000000000000000000000000000000000"
+      }
+    }
+  },
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "HairTop",
+      "HairLong",
+      "Body",
+      "Headband"
+    ]
+  },
+  "Race": "013746:Fallout4.esm",
+  "Keywords": [
+    "04F42C:Fallout4.esm",
+    "07820B:Fallout4.esm",
+    "23D317:Fallout4.esm"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "InstanceNaming": "20DE44:Fallout4.esm",
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "0009A4:AtomsGloryThreads.esp"
+    },
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "0009AF:AtomsGloryThreads.esp"
+    }
+  ],
+  "Value": 30,
+  "Weight": 1.5,
+  "Unused": "0x000000",
+  "Resistances": [
+    {
+      "DamageType": "060A85:Fallout4.esm",
+      "Value": 25
+    }
+  ],
+  "AttachParentSlots": [],
+  "ObjectTemplates": [
+    {
+      "Default": true,
+      "Properties": [
+        {
+          "MutagenObjectType": "ObjectModFormLinkIntProperty<Armor+Property>",
+          "Property": "MaterialSwaps",
+          "Record": "22C671:Fallout4.esm",
+          "Value": 289,
+          "FunctionType": "Add"
+        },
+        {
+          "MutagenObjectType": "ObjectModFormLinkIntProperty<Armor+Property>",
+          "Property": "MaterialSwaps",
+          "Record": "0009F5:AtomsGloryThreads.esp",
+          "Value": 289,
+          "FunctionType": "Add"
+        }
+      ]
+    }
+  ]
+}

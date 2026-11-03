@@ -1,0 +1,8 @@
+{
+  "MutagenObjectType": "GlobalFloat",
+  "FormKey": "000801:LunarTutorialArmor.esp",
+  "VersionControl": 8413,
+  "EditorID": "PlayerHasEquippedSecurityHelmet",
+  "Data": 0.0,
+  "OutputChar": true
+}

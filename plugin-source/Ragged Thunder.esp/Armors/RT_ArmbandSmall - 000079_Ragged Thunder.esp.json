@@ -1,0 +1,128 @@
+{
+  "FormKey": "000079:Ragged Thunder.esp",
+  "VersionControl": 13086,
+  "EditorID": "RT_ArmbandSmall",
+  "ObjectBounds": {
+    "First": "-5, -8, 0",
+    "Second": "5, 11, 6"
+  },
+  "PreviewTransform": "248D74:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Minutemen Armband (Small)"
+  },
+  "WorldModel": {
+    "Male": {
+      "Model": {
+        "File": "DLC04\\Clothes\\Disciples\\Disciples_LightArmor1_ArmLeftRight_GO.nif",
+        "Data": "0x0400000003000000000000000100000001000000AB5B5FE2646473004B3CAD9972375981646473004B3CAD996CDE8C61646473004B3CAD9951BD92996267736D29242287"
+      }
+    },
+    "Female": {
+      "Model": {
+        "File": "DLC04\\Clothes\\Disciples\\Disciples_LightArmor1_ArmLeftRight_GO.nif",
+        "Data": "0x0400000003000000000000000100000001000000AB5B5FE2646473004B3CAD9972375981646473004B3CAD996CDE8C61646473004B3CAD9951BD92996267736D29242287"
+      }
+    }
+  },
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "Ring"
+    ]
+  },
+  "Race": "013746:Fallout4.esm",
+  "Keywords": [
+    "07820B:Fallout4.esm",
+    "07FACA:Fallout4.esm",
+    "0F4AE9:Fallout4.esm",
+    "10C417:Fallout4.esm",
+    "23D317:Fallout4.esm",
+    "026B5E:DLCNukaWorld.esm",
+    "026B5F:DLCNukaWorld.esm",
+    "026B62:DLCNukaWorld.esm",
+    "026B86:DLCNukaWorld.esm"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "InstanceNaming": "184BC1:Fallout4.esm",
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "00007A:Ragged Thunder.esp"
+    }
+  ],
+  "Value": 2,
+  "Weight": 0.2,
+  "ArmorRating": 1,
+  "Unused": "0x000000",
+  "Resistances": [
+    {
+      "DamageType": "060A81:Fallout4.esm",
+      "Value": 1
+    }
+  ],
+  "AttachParentSlots": [
+    "0536C6:Fallout4.esm",
+    "022821:Fallout4.esm"
+  ],
+  "ObjectTemplates": [
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Default"
+      },
+      "Default": true,
+      "Includes": [
+        {
+          "Mod": "026B3F:DLCNukaWorld.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "18E59C:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Standard"
+      },
+      "Includes": [
+        {
+          "Mod": "026B3F:DLCNukaWorld.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "18E59C:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Epic"
+      },
+      "AddonIndex": 1,
+      "Keywords": [
+        "05F42D:Fallout4.esm"
+      ],
+      "Includes": [
+        {
+          "Mod": "026B20:DLCNukaWorld.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "026B1E:DLCNukaWorld.esm",
+          "DontUseAll": true
+        }
+      ]
+    }
+  ]
+}

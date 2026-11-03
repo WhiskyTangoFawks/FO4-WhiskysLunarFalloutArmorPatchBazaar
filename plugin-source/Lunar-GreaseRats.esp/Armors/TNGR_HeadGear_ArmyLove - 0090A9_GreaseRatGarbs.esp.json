@@ -1,0 +1,79 @@
+{
+  "FormKey": "0090A9:GreaseRatGarbs.esp",
+  "EditorID": "TNGR_HeadGear_ArmyLove",
+  "ObjectBounds": {
+    "First": "-8, -7, 0",
+    "Second": "8, 11, 13"
+  },
+  "PreviewTransform": "248D6A:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Helmet Army Love"
+  },
+  "ObjectEffect": "192195:Fallout4.esm",
+  "WorldModel": {
+    "Male": {
+      "Model": {
+        "File": "Tinuvia\\GreaseRatGarbs\\GO_HGArmyLoveNotWar.nif",
+        "Data": "0x0400000000000000000000000000000000000000"
+      }
+    }
+  },
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "HairTop",
+      "Headband"
+    ]
+  },
+  "Race": "013746:Fallout4.esm",
+  "Keywords": [
+    "0F4AE9:Fallout4.esm",
+    "10C418:Fallout4.esm",
+    "07820B:Fallout4.esm",
+    "23D317:Fallout4.esm",
+    "1833A2:Fallout4.esm",
+    "07FACA:Fallout4.esm",
+    "03C4F0:GreaseRatGarbs.esp"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "0090AA:GreaseRatGarbs.esp"
+    }
+  ],
+  "Value": 20,
+  "Weight": 3.0,
+  "ArmorRating": 10,
+  "Unused": "0x000000",
+  "AttachParentSlots": [
+    "1E32C8:Fallout4.esm"
+  ],
+  "ObjectTemplates": [
+    {
+      "Default": true,
+      "Includes": [
+        {
+          "Mod": "18E59C:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Standard"
+      },
+      "Includes": [
+        {
+          "Mod": "03C4F1:GreaseRatGarbs.esp",
+          "DontUseAll": true
+        }
+      ]
+    }
+  ]
+}

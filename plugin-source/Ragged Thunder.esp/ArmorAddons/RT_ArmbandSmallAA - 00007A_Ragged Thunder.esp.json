@@ -1,0 +1,44 @@
+{
+  "FormKey": "00007A:Ragged Thunder.esp",
+  "MajorRecordFlagsRaw": 512,
+  "VersionControl": 13086,
+  "EditorID": "RT_ArmbandSmallAA",
+  "Fallout4MajorRecordFlags": [
+    "0x200"
+  ],
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "RightArmArmor"
+    ]
+  },
+  "Race": "013746:Fallout4.esm",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "Unknown": 2,
+  "Unknown2": 23,
+  "WorldModel": {
+    "Male": {
+      "File": "Meshes\\Ragged Thunder\\RT_ArmbandSmall_M.nif",
+      "Data": "0x04000000030000000000000001000000010000004229F052646473004B3CAD999B45F631646473004B3CAD9985AC23D1646473004B3CAD991D7C54196267736D29242287"
+    },
+    "Female": {
+      "File": "Meshes\\Ragged Thunder\\RT_ArmbandSmall_F.nif",
+      "Data": "0x04000000030000000000000001000000010000004229F052646473004B3CAD999B45F631646473004B3CAD9985AC23D1646473004B3CAD991D7C54196267736D29242287"
+    }
+  },
+  "AdditionalRaces": [
+    "0E8D09:Fallout4.esm",
+    "0EAFB6:Fallout4.esm",
+    "10BD65:Fallout4.esm"
+  ],
+  "BoneData": {},
+  "MajorFlags": [
+    "0x200"
+  ]
+}

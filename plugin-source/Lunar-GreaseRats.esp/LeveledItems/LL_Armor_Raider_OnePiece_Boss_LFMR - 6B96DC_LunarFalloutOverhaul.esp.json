@@ -1,0 +1,109 @@
+{
+  "FormKey": "6B96DC:LunarFalloutOverhaul.esp",
+  "EditorID": "LL_Armor_Raider_OnePiece_Boss_LFMR",
+  "MaxCount": 0,
+  "Flags": [
+    "CalculateFromAllLevelsLessThanOrEqualPlayer",
+    "CalculateForEachItemInCount"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "0732AE:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 5,
+        "Reference": "0B2D8D:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 5,
+        "Reference": "02F7DF:GreaseRatGarbs.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 15,
+        "Reference": "0732B9:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 20,
+        "Reference": "570A8E:LunarFalloutOverhaul.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 25,
+        "Reference": "04FA88:DLCCoast.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 30,
+        "Reference": "04E698:DLCCoast.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 35,
+        "Reference": "545F59:LunarFalloutOverhaul.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 35,
+        "Reference": "545F5A:LunarFalloutOverhaul.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 35,
+        "Reference": "545F5B:LunarFalloutOverhaul.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 35,
+        "Reference": "54A3B1:LunarFalloutOverhaul.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 35,
+        "Reference": "54A3B1:LunarFalloutOverhaul.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 35,
+        "Reference": "55F944:LunarFalloutOverhaul.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 35,
+        "Reference": "55F949:LunarFalloutOverhaul.esp",
+        "Count": 1
+      }
+    }
+  ]
+}

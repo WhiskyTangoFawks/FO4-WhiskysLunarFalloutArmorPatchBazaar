@@ -1,0 +1,66 @@
+{
+  "FormKey": "03BB78:AtomsGloryThreads.esp",
+  "EditorID": "TNCA_Armor_Artemis",
+  "ObjectBounds": {
+    "First": "-16, 2, -1",
+    "Second": "17, 45, 9"
+  },
+  "PreviewTransform": "186DD7:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Atom's Artemis"
+  },
+  "ObjectEffect": "2483DA:Fallout4.esm",
+  "WorldModel": {
+    "Male": {
+      "Model": {
+        "File": "Tinuvia\\SimSConqAtomsGlory\\Armor\\Artemis_GO.nif",
+        "Data": "0x0400000000000000000000000000000000000000"
+      }
+    }
+  },
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "Body",
+      "LeftHand",
+      "RightHand"
+    ]
+  },
+  "Race": "013746:Fallout4.esm",
+  "Keywords": [
+    "04F42C:Fallout4.esm",
+    "07820B:Fallout4.esm",
+    "23D317:Fallout4.esm"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "InstanceNaming": "184BC1:Fallout4.esm",
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "0009C1:AtomsGloryThreads.esp"
+    },
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "03BB77:AtomsGloryThreads.esp"
+    }
+  ],
+  "Value": 15,
+  "Weight": 4.0,
+  "ArmorRating": 10,
+  "Unused": "0x000000",
+  "Resistances": [
+    {
+      "DamageType": "060A85:Fallout4.esm",
+      "Value": 25
+    }
+  ],
+  "AttachParentSlots": [],
+  "ObjectTemplates": [
+    {
+      "Default": true
+    }
+  ]
+}

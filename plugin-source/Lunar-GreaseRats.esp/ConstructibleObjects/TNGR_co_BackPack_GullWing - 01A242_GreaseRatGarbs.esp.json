@@ -1,0 +1,27 @@
+{
+  "FormKey": "01A242:GreaseRatGarbs.esp",
+  "EditorID": "TNGR_co_BackPack_GullWing",
+  "Components": [
+    {
+      "Component": "1223C7:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "196AB9:Fallout4.esm",
+      "Count": 1
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Pale Wings. +1 AGILITY"
+  },
+  "CreatedObject": "011959:GreaseRatGarbs.esp",
+  "Categories": [
+    "01A223:GreaseRatGarbs.esp"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

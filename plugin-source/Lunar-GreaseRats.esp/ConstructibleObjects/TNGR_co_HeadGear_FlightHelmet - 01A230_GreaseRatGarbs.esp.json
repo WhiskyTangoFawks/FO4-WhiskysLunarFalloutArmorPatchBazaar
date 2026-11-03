@@ -1,0 +1,35 @@
+{
+  "FormKey": "01A230:GreaseRatGarbs.esp",
+  "EditorID": "TNGR_co_HeadGear_FlightHelmet",
+  "Components": [
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "01FAA5:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "01FAB7:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "042565:Fallout4.esm",
+      "Count": 1
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "PER +1, Energy resist +5"
+  },
+  "CreatedObject": "0090AB:GreaseRatGarbs.esp",
+  "Categories": [
+    "01A223:GreaseRatGarbs.esp"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

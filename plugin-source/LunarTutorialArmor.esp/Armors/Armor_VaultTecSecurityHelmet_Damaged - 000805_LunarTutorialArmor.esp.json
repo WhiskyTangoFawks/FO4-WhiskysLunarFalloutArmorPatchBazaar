@@ -1,0 +1,68 @@
+{
+  "FormKey": "000805:LunarTutorialArmor.esp",
+  "EditorID": "Armor_VaultTecSecurityHelmet_Damaged",
+  "ObjectBounds": {
+    "First": "-7, -10, -3",
+    "Second": "7, 10, 10"
+  },
+  "PreviewTransform": "2490C4:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Damaged Vault-Tec Security Helmet"
+  },
+  "WorldModel": {
+    "Male": {
+      "Model": {
+        "File": "Armor\\VaultTecSecurity\\GO_VaultTechHelmet.nif",
+        "Data": "0x0400000007000000000000000300000001000000BF79ECA764647300BE643C4CDF3E8D75646473001427ED1FF0585AA6646473001427ED1F29345CC5646473001427ED1F37DD8925646473001427ED1F18BB5EF6646473001427ED1F24389F9F646473001CDB88C565FD42CD6267736D862D0791"
+      }
+    },
+    "Female": {
+      "Model": {
+        "File": "Armor\\VaultTecSecurity\\GO_VaultTechHelmet.nif",
+        "Data": "0x0400000007000000000000000300000001000000BF79ECA764647300BE643C4CDF3E8D75646473001427ED1FF0585AA6646473001427ED1F29345CC5646473001427ED1F37DD8925646473001427ED1F18BB5EF6646473001427ED1F24389F9F646473001CDB88C565FD42CD6267736D862D0791"
+      }
+    }
+  },
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "HairTop",
+      "HairLong",
+      "Headband"
+    ]
+  },
+  "Race": "013746:Fallout4.esm",
+  "Keywords": [
+    "07820B:Fallout4.esm",
+    "0F4AE9:Fallout4.esm",
+    "10C418:Fallout4.esm",
+    "23D317:Fallout4.esm"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "0821B5:Fallout4.esm"
+    },
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "22DA5B:Fallout4.esm"
+    }
+  ],
+  "Value": 4,
+  "Weight": 3.0,
+  "ArmorRating": 4,
+  "Unused": "0x000000",
+  "ObjectTemplates": [
+    {
+      "IsEditorOnly": true,
+      "LevelMax": 100,
+      "Keywords": [
+        "052442:Fallout4.esm"
+      ]
+    }
+  ]
+}

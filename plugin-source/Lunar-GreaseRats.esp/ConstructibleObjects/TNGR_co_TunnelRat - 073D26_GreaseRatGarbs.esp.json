@@ -1,0 +1,39 @@
+{
+  "FormKey": "073D26:GreaseRatGarbs.esp",
+  "EditorID": "TNGR_co_TunnelRat",
+  "Components": [
+    {
+      "Component": "1223C7:Fallout4.esm",
+      "Count": 3
+    },
+    {
+      "Component": "01FAAE:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "01FAA5:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "0EEBED:Fallout4.esm",
+      "Count": 1
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "LUCK +2, Damage Resistance +1, Fire Resistance +10"
+  },
+  "CreatedObject": "073D25:GreaseRatGarbs.esp",
+  "Categories": [
+    "01A223:GreaseRatGarbs.esp"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

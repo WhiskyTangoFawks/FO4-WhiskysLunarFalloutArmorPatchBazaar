@@ -1,0 +1,39 @@
+{
+  "FormKey": "062BD4:GreaseRatGarbs.esp",
+  "EditorID": "TNGR_co_Brynja",
+  "Components": [
+    {
+      "Component": "1223C7:Fallout4.esm",
+      "Count": 3
+    },
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "01FAA5:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "01FAB9:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "060EC0:Fallout4.esm",
+      "Count": 1
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "CHAR +2, Damage Resistance +1, Energy Resistance +10"
+  },
+  "CreatedObject": "062BD3:GreaseRatGarbs.esp",
+  "Categories": [
+    "01A223:GreaseRatGarbs.esp"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

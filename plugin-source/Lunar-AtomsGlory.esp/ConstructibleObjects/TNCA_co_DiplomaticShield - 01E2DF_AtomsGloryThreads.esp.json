@@ -1,0 +1,23 @@
+{
+  "FormKey": "01E2DF:AtomsGloryThreads.esp",
+  "EditorID": "TNCA_co_DiplomaticShield",
+  "Components": [
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 1
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "CreatedObject": "01E2DD:AtomsGloryThreads.esp",
+  "Categories": [
+    "06980C:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

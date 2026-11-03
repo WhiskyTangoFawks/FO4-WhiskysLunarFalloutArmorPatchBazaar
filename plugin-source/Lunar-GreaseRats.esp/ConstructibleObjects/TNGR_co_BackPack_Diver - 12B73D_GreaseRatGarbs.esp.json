@@ -1,0 +1,31 @@
+{
+  "FormKey": "12B73D:GreaseRatGarbs.esp",
+  "EditorID": "TNGR_co_BackPack_Diver",
+  "Components": [
+    {
+      "Component": "01FAB0:Fallout4.esm",
+      "Count": 2
+    },
+    {
+      "Component": "01FA91:Fallout4.esm",
+      "Count": 2
+    },
+    {
+      "Component": "01FAB9:Fallout4.esm",
+      "Count": 1
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Increases Carry Weight by 30."
+  },
+  "CreatedObject": "12B736:GreaseRatGarbs.esp",
+  "Categories": [
+    "01A223:GreaseRatGarbs.esp"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "FormKey": "015BA0:AtomsGloryThreads.esp",
+  "MajorRecordFlagsRaw": 1073741824,
+  "EditorID": "TNCA_RadSword",
+  "Fallout4MajorRecordFlags": [
+    "0x40000000"
+  ],
+  "ObjectBounds": {
+    "First": "-22, -12, -8",
+    "Second": "17, 77, 8"
+  },
+  "PreviewTransform": "12EF97:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Rad Sword"
+  },
+  "Model": {
+    "File": "Tinuvia\\SimSConqAtomsGlory\\Weapons\\RadSwordFull_1.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "ObjectEffect": "249CC5:Fallout4.esm",
+  "EquipmentType": "013F42:Fallout4.esm",
+  "BlockBashImpactDataSet": "0A726B:Fallout4.esm",
+  "AlternateBlockMaterial": "0A726C:Fallout4.esm",
+  "Keywords": [
+    "023465:Fallout4.esm",
+    "04A0A4:Fallout4.esm",
+    "093EB9:Fallout4.esm",
+    "0CF6B7:Fallout4.esm",
+    "0F4AEA:Fallout4.esm",
+    "10C89B:Fallout4.esm",
+    "14EC5B:Fallout4.esm",
+    "1C9E79:Fallout4.esm",
+    "225768:Fallout4.esm"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "InstanceNaming": "0B9738:Fallout4.esm",
+  "AttachParentSlots": [
+    "05524C:Fallout4.esm",
+    "1E32C8:Fallout4.esm"
+  ],
+  "ObjectTemplates": [
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Default"
+      },
+      "Default": true,
+      "Includes": [
+        {
+          "Mod": "0E7C3E:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Standard"
+      },
+      "Keywords": [
+        "027FA2:Fallout4.esm"
+      ],
+      "Includes": [
+        {
+          "Mod": "0E7C3E:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Standard Epic"
+      },
+      "AddonIndex": 1,
+      "Keywords": [
+        "05F42D:Fallout4.esm"
+      ],
+      "Includes": [
+        {
+          "Mod": "14EC64:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Simple"
+      },
+      "Keywords": [
+        "230300:Fallout4.esm"
+      ],
+      "Includes": [
+        {
+          "Mod": "0E7C3E:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Simple Epic"
+      },
+      "AddonIndex": 3,
+      "Keywords": [
+        "05F42D:Fallout4.esm"
+      ]
+    }
+  ],
+  "FirstPersonModel": {
+    "File": "Tinuvia\\SimSConqAtomsGlory\\Weapons\\RadSwordFull_1.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Speed": 1.0,
+  "ReloadSpeed": 1.0,
+  "Reach": 0.8,
+  "MaxRange": 10.0,
+  "OnHit": "DismemberOnly",
+  "Flags": [
+    "CritEffectOnDeath"
+  ],
+  "AnimationType": "OneHandSword",
+  "Weight": 3.0,
+  "Value": 200,
+  "BaseDamage": 29,
+  "SoundLevel": "Normal",
+  "AttackSound": "231FC4:Fallout4.esm",
+  "IdleSound": "231FC5:Fallout4.esm",
+  "EquipSound": "0C06CF:Fallout4.esm",
+  "UnequipSound": "1526AC:Fallout4.esm",
+  "AnimationAttackSeconds": 1.117955,
+  "ActionPointCost": 35.0,
+  "Stagger": "Small",
+  "Unknown3": 2139095039,
+  "CritDamageMult": 2.0,
+  "CritChargeBonus": 1.0,
+  "CritEffect": "1478EC:Fallout4.esm",
+  "ImpactDataSet": "2388AB:Fallout4.esm",
+  "DamageTypes": [
+    {
+      "DamageType": "060A81:Fallout4.esm",
+      "Value": 13
+    }
+  ],
+  "MajorFlags": [
+    "0x40000000"
+  ]
+}

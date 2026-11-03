@@ -1,0 +1,14 @@
+{
+  "ModKey": "Lunar-AtomsGlory.esp",
+  "GameRelease": "Fallout4",
+  "ModHeader": {
+    "Flags": [
+      "Small"
+    ],
+    "Stats": {
+      "NextFormID": 1
+    },
+    "Author": "WhiskyTangoFox",
+    "Description": "LunarFalloutPlus Patch"
+  }
+}

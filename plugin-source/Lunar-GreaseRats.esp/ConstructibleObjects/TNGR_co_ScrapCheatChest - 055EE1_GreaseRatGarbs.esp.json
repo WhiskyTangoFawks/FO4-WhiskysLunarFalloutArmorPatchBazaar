@@ -1,0 +1,29 @@
+{
+  "FormKey": "055EE1:GreaseRatGarbs.esp",
+  "EditorID": "TNGR_co_ScrapCheatChest",
+  "PickUpSound": "02B014:Fallout4.esm",
+  "PutDownSound": "02B015:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "0731A4:Fallout4.esm",
+      "Count": 3
+    },
+    {
+      "Component": "069081:Fallout4.esm",
+      "Count": 2
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "CreatedObject": "004C52:GreaseRatGarbs.esp",
+  "Categories": [
+    "106D8F:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

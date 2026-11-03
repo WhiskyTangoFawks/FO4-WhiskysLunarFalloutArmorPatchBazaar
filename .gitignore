@@ -1,0 +1,8 @@
+*
+!/.gitignore
+!/.gitattributes
+!/build.json
+!/plugin-source/
+!/plugin-source/**
+!/Whisky's\ Lunar\ Fallout\ Armor\ Patch\ Bazaar.manifest.json
+/Scripts/ArmorAutoEquip.pex

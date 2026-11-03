@@ -1,0 +1,35 @@
+{
+  "FormKey": "01A23A:GreaseRatGarbs.esp",
+  "EditorID": "TNGR_co_HeadGear_CapsHat",
+  "Components": [
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "01FAA5:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "0FC104:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "00000F:Fallout4.esm",
+      "Count": 5
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "LUCK +1"
+  },
+  "CreatedObject": "01195D:GreaseRatGarbs.esp",
+  "Categories": [
+    "01A223:GreaseRatGarbs.esp"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

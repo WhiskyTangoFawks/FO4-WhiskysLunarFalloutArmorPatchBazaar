@@ -1,0 +1,72 @@
+{
+  "FormKey": "00087A:AtomsGloryThreads.esp",
+  "EditorID": "TNCA_Armor_Wastelander_01_Hide",
+  "ObjectBounds": {
+    "First": "-15, -16, -1",
+    "Second": "18, 13, 9"
+  },
+  "PreviewTransform": "211A53:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Atom Hide Outfit"
+  },
+  "WorldModel": {
+    "Male": {
+      "Model": {
+        "File": "Clothes\\Wastelander\\OutfitGO.nif",
+        "Data": "0x0400000000000000000000000000000000000000"
+      }
+    }
+  },
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "Body",
+      "LeftHand",
+      "RightHand",
+      "TorsoUnderArmor",
+      "LeftArmUnderArmor",
+      "RightArmUnderArmor",
+      "LeftLegUnderArmor",
+      "RightLegUnderArmor"
+    ]
+  },
+  "Race": "013746:Fallout4.esm",
+  "Keywords": [
+    "07820B:Fallout4.esm",
+    "07FACA:Fallout4.esm",
+    "10C417:Fallout4.esm",
+    "1909D4:Fallout4.esm",
+    "00AD33:AtomsGloryThreads.esp"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "0009C8:AtomsGloryThreads.esp"
+    },
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "0009B8:AtomsGloryThreads.esp"
+    }
+  ],
+  "Value": 13,
+  "Weight": 4.0,
+  "ArmorRating": 1,
+  "Unused": "0x000000",
+  "AttachParentSlots": [
+    "022821:Fallout4.esm"
+  ],
+  "ObjectTemplates": [
+    {
+      "Includes": [
+        {
+          "Mod": "18E59C:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    }
+  ]
+}

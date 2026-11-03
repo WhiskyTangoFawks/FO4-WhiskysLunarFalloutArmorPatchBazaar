@@ -1,0 +1,13 @@
+{
+  "FormKey": "033C31:GreaseRatGarbs.esp",
+  "EditorID": "TNGR_ControllerQuest",
+  "Data": {
+    "Flags": [
+      "StartsEnabled",
+      "RunOnce"
+    ],
+    "Priority": 40
+  },
+  "UnusedConditions": [],
+  "Aliases": []
+}

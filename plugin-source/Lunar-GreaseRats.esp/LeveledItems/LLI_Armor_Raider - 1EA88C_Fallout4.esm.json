@@ -1,0 +1,45 @@
+{
+  "FormKey": "1EA88C:Fallout4.esm",
+  "EditorID": "LLI_Armor_Raider",
+  "MaxCount": 0,
+  "Flags": [
+    "CalculateForEachItemInCount"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "1EA888:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 4,
+        "Reference": "000008:Lunar-GreaseRats.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 7,
+        "Reference": "008190:LunarFalloutOverhaul.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 20,
+        "Reference": "1A72CA:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 45,
+        "Reference": "008191:LunarFalloutOverhaul.esp",
+        "Count": 1
+      }
+    }
+  ]
+}

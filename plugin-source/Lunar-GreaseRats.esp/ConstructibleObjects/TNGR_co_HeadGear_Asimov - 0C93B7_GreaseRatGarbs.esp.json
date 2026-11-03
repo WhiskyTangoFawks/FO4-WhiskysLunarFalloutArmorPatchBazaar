@@ -1,0 +1,35 @@
+{
+  "FormKey": "0C93B7:GreaseRatGarbs.esp",
+  "EditorID": "TNGR_co_HeadGear_Asimov",
+  "Components": [
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "01FAA5:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "01DBB7:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "01FA94:Fallout4.esm",
+      "Count": 1
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "PER +1"
+  },
+  "CreatedObject": "0C93B4:GreaseRatGarbs.esp",
+  "Categories": [
+    "01A223:GreaseRatGarbs.esp"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

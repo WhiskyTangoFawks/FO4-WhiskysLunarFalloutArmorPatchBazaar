@@ -1,0 +1,226 @@
+{
+  "FormKey": "000817:AtomsGloryThreads.esp",
+  "EditorID": "TNCA_CoALongSkirt_testing",
+  "ObjectBounds": {
+    "First": "-22, -15, -104",
+    "Second": "21, 12, -48"
+  },
+  "PreviewTransform": "2490C0:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Atom's Long Skirt"
+  },
+  "ObjectEffect": "192194:Fallout4.esm",
+  "WorldModel": {
+    "Male": {
+      "Model": {
+        "File": "Clothes\\ChildrenOfAtom\\MSkirt.nif",
+        "Data": "0x0400000000000000000000000000000000000000"
+      }
+    },
+    "Female": {
+      "Model": {
+        "File": "Clothes\\ChildrenOfAtom\\FSkirt.nif",
+        "Data": "0x0400000000000000000000000000000000000000"
+      }
+    }
+  },
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "LeftLegUnderArmor"
+    ]
+  },
+  "Race": "013746:Fallout4.esm",
+  "Keywords": [
+    "06C0ED:Fallout4.esm",
+    "23D317:Fallout4.esm",
+    "07820B:Fallout4.esm"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "InstanceNaming": "184BC1:Fallout4.esm",
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "0009BE:AtomsGloryThreads.esp"
+    }
+  ],
+  "Value": 10,
+  "Weight": 1.0,
+  "ArmorRating": 2,
+  "Unused": "0x000000",
+  "AttachParentSlots": [],
+  "ObjectTemplates": [
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Default"
+      },
+      "Default": true,
+      "Includes": [
+        {
+          "Mod": "182E5C:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "0802A8:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "18E59C:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Light"
+      },
+      "Keywords": [
+        "182E78:Fallout4.esm"
+      ],
+      "Includes": [
+        {
+          "Mod": "182E5C:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "0802A8:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "18E59C:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Medium"
+      },
+      "Keywords": [
+        "182E79:Fallout4.esm"
+      ],
+      "Includes": [
+        {
+          "Mod": "182E6B:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "0802A8:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "18E59C:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Heavy"
+      },
+      "Keywords": [
+        "182E7A:Fallout4.esm"
+      ],
+      "Includes": [
+        {
+          "Mod": "182E6E:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "0802A8:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "18E59C:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Light Epic"
+      },
+      "AddonIndex": 1,
+      "Keywords": [
+        "05F42D:Fallout4.esm"
+      ],
+      "Includes": [
+        {
+          "Mod": "182E5C:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "182E7C:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "18E57A:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Medium Epic"
+      },
+      "AddonIndex": 2,
+      "Keywords": [
+        "05F42D:Fallout4.esm"
+      ],
+      "Includes": [
+        {
+          "Mod": "182E6B:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "18402B:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "18E57A:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Heavy Epic"
+      },
+      "AddonIndex": 3,
+      "Keywords": [
+        "05F42D:Fallout4.esm"
+      ],
+      "Includes": [
+        {
+          "Mod": "182E6E:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "18402C:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "18E57A:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    }
+  ]
+}

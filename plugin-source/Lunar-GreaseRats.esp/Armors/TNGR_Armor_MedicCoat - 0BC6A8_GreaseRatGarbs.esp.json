@@ -1,0 +1,74 @@
+{
+  "FormKey": "0BC6A8:GreaseRatGarbs.esp",
+  "EditorID": "TNGR_Armor_MedicCoat",
+  "ObjectBounds": {
+    "First": "-13, -10, 0",
+    "Second": "13, 10, 6"
+  },
+  "PreviewTransform": "186DDF:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Medic Coat"
+  },
+  "WorldModel": {
+    "Male": {
+      "Model": {
+        "File": "Tinuvia\\GreaseRatGarbs\\GO_MedicCoat.nif",
+        "Data": "0x0400000000000000000000000000000000000000"
+      }
+    }
+  },
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "TorsoUnderArmor"
+    ]
+  },
+  "Race": "013746:Fallout4.esm",
+  "Keywords": [
+    "04F42C:Fallout4.esm",
+    "07820B:Fallout4.esm",
+    "1909D7:Fallout4.esm",
+    "07FACA:Fallout4.esm",
+    "015DBA:GreaseRatGarbs.esp"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "0BC6A4:GreaseRatGarbs.esp"
+    }
+  ],
+  "Value": 10,
+  "Weight": 1.0,
+  "Unused": "0x000000",
+  "AttachParentSlots": [
+    "022821:Fallout4.esm"
+  ],
+  "ObjectTemplates": [
+    {
+      "Default": true,
+      "Includes": [
+        {
+          "Mod": "18E59C:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Standard"
+      },
+      "Includes": [
+        {
+          "Mod": "015DB9:GreaseRatGarbs.esp",
+          "DontUseAll": true
+        }
+      ]
+    }
+  ]
+}

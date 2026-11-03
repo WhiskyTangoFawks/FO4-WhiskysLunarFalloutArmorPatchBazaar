@@ -1,0 +1,82 @@
+{
+  "FormKey": "000874:AtomsGloryThreads.esp",
+  "EditorID": "TNCA_Armor_Wastelander_Heavy",
+  "ObjectBounds": {
+    "First": "-24, -31, -2",
+    "Second": "26, 22, 23"
+  },
+  "PreviewTransform": "2490C5:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Genesis Uncaged"
+  },
+  "WorldModel": {
+    "Male": {
+      "Model": {
+        "File": "Armor\\RaiderHeavy\\ArmorHeavyGO.nif",
+        "Data": "0x0400000000000000000000000000000000000000",
+        "MaterialSwap": "0009F9:AtomsGloryThreads.esp"
+      }
+    }
+  },
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "Body",
+      "LeftHand",
+      "RightHand",
+      "TorsoArmor",
+      "LeftArmArmor",
+      "RightArmArmor",
+      "LeftLegArmor",
+      "RightLegArmor"
+    ]
+  },
+  "Race": "013746:Fallout4.esm",
+  "Keywords": [
+    "07820B:Fallout4.esm",
+    "07FACA:Fallout4.esm",
+    "0F4AE9:Fallout4.esm",
+    "20DE40:Fallout4.esm",
+    "23D317:Fallout4.esm",
+    "00AD33:AtomsGloryThreads.esp"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "0009B5:AtomsGloryThreads.esp"
+    },
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "0009B7:AtomsGloryThreads.esp"
+    }
+  ],
+  "Value": 90,
+  "Weight": 27.0,
+  "ArmorRating": 24,
+  "Unused": "0x000000",
+  "Resistances": [
+    {
+      "DamageType": "060A81:Fallout4.esm",
+      "Value": 27
+    }
+  ],
+  "AttachParentSlots": [
+    "20DE3E:Fallout4.esm",
+    "022821:Fallout4.esm",
+    "1E32C8:Fallout4.esm"
+  ],
+  "ObjectTemplates": [
+    {
+      "Includes": [
+        {
+          "Mod": "18E59C:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    }
+  ]
+}

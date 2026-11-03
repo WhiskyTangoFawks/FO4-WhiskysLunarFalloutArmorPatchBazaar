@@ -1,0 +1,35 @@
+{
+  "FormKey": "000008:Lunar-GreaseRats.esp",
+  "EditorID": "LLI_Full_Armor_Raider_grease",
+  "MaxCount": 0,
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "1EA888:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "1EA888:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "1EA888:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "000007:Lunar-GreaseRats.esp",
+        "Count": 1
+      }
+    }
+  ]
+}
