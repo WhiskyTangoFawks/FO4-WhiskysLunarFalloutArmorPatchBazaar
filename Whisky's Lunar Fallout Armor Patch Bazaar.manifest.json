@@ -1,9 +1,3 @@
 {
-"version":1,
-"packages":[
-{"kind":"installationFile","name":"Merged Download for LitR-68956-8-1-1772181595.7z","packageVersion":"8.1.0.0","size":28832,"hash":"PXqsK3D8e0U=","host":{"nexus":{"game":"fallout4","mod":68956,"file":387554}}}
-],
-"files":{
-"Scripts/ArmorAutoEquip.pex":"OKZzEjjc7IA="
-}
+"version":1
 }
