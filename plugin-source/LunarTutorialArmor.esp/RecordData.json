@@ -6,11 +6,20 @@
       "Small"
     ],
     "Stats": {
-      "Version": 0.95,
-      "NextFormID": 2054
+      "Version": 0.95
     },
     "Author": "WhiskyTangoFox",
     "Description": "",
+    "MasterReferences": [
+      {
+        "Master": "Fallout4.esm",
+        "FileSize": 0
+      },
+      {
+        "Master": "Unofficial Fallout 4 Patch.esp",
+        "FileSize": 0
+      }
+    ],
     "INTV": "0x01000000"
   }
 }

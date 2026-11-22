@@ -8,8 +8,8 @@
         "Properties": [
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "TNCA_DiplomacyItemsCount",
-            "Object": "01E2DE:AtomsGloryThreads.esp"
+            "Name": "ChildrenOfAtomFaction",
+            "Object": "02FB84:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
@@ -18,8 +18,8 @@
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "ChildrenOfAtomFaction",
-            "Object": "02FB84:Fallout4.esm"
+            "Name": "TNCA_DiplomacyItemsCount",
+            "Object": "01E2DE:AtomsGloryThreads.esp"
           }
         ]
       }

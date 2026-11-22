@@ -1,0 +1,33 @@
+{
+  "ModKey": "Lunar-GreaseRats.esp",
+  "GameRelease": "Fallout4",
+  "ModHeader": {
+    "Flags": [
+      "Small"
+    ],
+    "Author": "WhiskyTangoFox",
+    "Description": "LunarFalloutPlus Patch",
+    "MasterReferences": [
+      {
+        "Master": "Fallout4.esm",
+        "FileSize": 0
+      },
+      {
+        "Master": "DLCCoast.esm",
+        "FileSize": 0
+      },
+      {
+        "Master": "DLCNukaWorld.esm",
+        "FileSize": 0
+      },
+      {
+        "Master": "LunarFalloutOverhaul.esp",
+        "FileSize": 0
+      },
+      {
+        "Master": "GreaseRatGarbs.esp",
+        "FileSize": 0
+      }
+    ]
+  }
+}
